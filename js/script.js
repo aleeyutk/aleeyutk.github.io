@@ -211,11 +211,11 @@ document.addEventListener('DOMContentLoaded', function() {
     const ARCHIVE_PROJECTS = [
         {
             slug: 'hybrid-data-security',
-            title: 'Hybrid Data Security Models',
-            subtitle: 'Comparative Cryptography & LSB Steganography Study',
-            badge: 'Academic Capstone',
-            description: 'A desktop application and research paper evaluating two-tier data confidentiality by combining AES/DES cryptographic algorithms with Least Significant Bit (LSB) image steganography.',
-            technologies: ['Java', 'Java Swing', 'AES Cryptography', 'DES Cryptography', 'LSB Steganography'],
+            title: 'Hybrid Data Security Suite',
+            subtitle: 'Authenticated Cryptography & Multi-Channel Steganography',
+            badge: 'Academic Capstone & Benchmark',
+            description: 'An enterprise-grade hybrid security system combining authenticated AES-256-GCM encryption with anti-steganalysis PRNG bit scattering across multi-channel RGB images and WAV audio containers, achieving PSNR > 71 dB, 12x capacity scaling, and 100% data recovery accuracy.',
+            technologies: ['Java 21', 'AES-256-GCM', 'PBKDF2', 'Multi-Channel RGB LSB', 'WAV RIFF Audio', 'Fisher-Yates PRNG', 'Java Swing'],
             paperUrl: 'projects/MYProject.pdf',
             repoUrl: 'https://github.com/aleeyutk/final-year-project'
         }
